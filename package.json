@@ -21,7 +21,7 @@
     "ts-node": "^10.9.1",
     "typescript": "^5.0.0",
     "wdio-html-nice-reporter": "^8.1.7",
-    "wdio-wait-for": "^3.0.6"
+    "wdio-wait-for": "^3.1.1"
   },
   "scripts": {
     "postinstall": "npx appium driver install uiautomator2 && npx appium driver install xcuitest || echo 'Drivers installation completed'",
